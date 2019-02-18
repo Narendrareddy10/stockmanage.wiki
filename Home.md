@@ -23,3 +23,7 @@ https://github.com/MisterBooo/LeetCodeAnimation
 For Good Presentation decks
 https://speakerdeck.com/p/featured,
 https://github.com/thinktecture
+
+
+The OAuth 2.0 Authorization Framework(RFC 6749) : https://tools.ietf.org/html/rfc6749
+
