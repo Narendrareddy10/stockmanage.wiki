@@ -19,3 +19,6 @@ http://www.lecloud.net/tagged/scalability
 
 For Coding Questions
 https://github.com/MisterBooo/LeetCodeAnimation
+
+For Good Presentation decks
+https://speakerdeck.com/p/featured
