@@ -33,3 +33,7 @@ https://www.algoexpert.io/questions
 
 **Drawbacks Of Singleton:**
 https://www.vojtechruzicka.com/singleton-pattern-pitfalls/
+
+Jackson Annotations for JSON : 
+https://dzone.com/articles/jackson-annotations-for-json-part-1-serialization
+https://dzone.com/articles/jackson-annotations-for-json-part-3-deserialization
